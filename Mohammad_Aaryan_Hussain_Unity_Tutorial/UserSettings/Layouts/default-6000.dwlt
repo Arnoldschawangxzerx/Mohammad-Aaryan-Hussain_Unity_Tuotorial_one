@@ -43,8 +43,8 @@ MonoBehaviour:
     y: 0
     width: 597.3334
     height: 1293.3334
-  m_MinSize: {x: 400, y: 600}
-  m_MaxSize: {x: 600, y: 1200}
+  m_MinSize: {x: 401, y: 626}
+  m_MaxSize: {x: 601, y: 1226}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 112}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 41
+  controlID: 42
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -122,8 +122,8 @@ MonoBehaviour:
     y: 0
     width: 370.66666
     height: 832
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -251,7 +251,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 42
+  controlID: 43
   draggingID: 0
 --- !u!114 &11
 MonoBehaviour:
@@ -277,7 +277,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 43
+  controlID: 44
   draggingID: 0
 --- !u!114 &12
 MonoBehaviour:
@@ -684,7 +684,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets/Materials
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -694,7 +694,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets/Prefabs
+  - Assets/Materials
   m_LastFoldersGridSize: 16
   m_LastProjectPath: C:\Users\dotlab.user\Setup Guide In-Editor Tutorial
   m_LockTracker:
@@ -703,12 +703,12 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 79}
     m_SelectedIDs:
-    - m_Data: 39634
+    - m_Data: 39662
     m_LastClickedID:
-      m_Data: 39634
+      m_Data: 39662
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 39306
+    - m_Data: 39334
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -743,7 +743,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 39306
+    - m_Data: 39334
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -900,6 +900,9 @@ MonoBehaviour:
         m_Data: 0
       m_ExpandedIDs:
       - m_Data: -1290
+      - m_Data: 37926
+      - m_Data: 37974
+      - m_Data: 38028
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -917,7 +920,7 @@ MonoBehaviour:
         m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
-        m_ClientGUIView: {fileID: 2}
+        m_ClientGUIView: {fileID: 5}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -1436,9 +1439,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -12.4570465, y: 9.553827, z: 25.669626}
+    m_Target: {x: 16.33, y: 6, z: 4.07}
     speed: 2
-    m_Value: {x: -12.4570465, y: 9.553827, z: 25.669626}
+    m_Value: {x: 20.565138, y: -1.2190038, z: 13.118414}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1484,13 +1487,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.482
   m_Rotation:
-    m_Target: {x: 0.06390505, y: 0.9168377, z: -0.16335686, w: 0.35866714}
+    m_Target: {x: -0.074951805, y: -0.9129886, z: 0.19538344, w: -0.35023704}
     speed: 2
-    m_Value: {x: 0.06390506, y: 0.9168376, z: -0.16335684, w: 0.35866717}
+    m_Value: {x: -0.23286861, y: -0.36217612, z: 0.09395614, w: -0.8976546}
   m_Size:
     m_Target: 10
     speed: 2
-    m_Value: 10
+    m_Value: 14.233392
   m_Ortho:
     m_Target: 0
     speed: 2
